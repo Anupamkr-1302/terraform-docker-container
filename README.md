@@ -59,7 +59,7 @@ terraform-docker-container/
   ```bash
   sudo lsof -i :8080
   ```
-- Resolved by either stopping Jenkins or updating container port.
+- Resolved by stopping Jenkins.
 
 ---
 
